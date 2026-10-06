@@ -31,13 +31,13 @@ fn split(text : String) -> Array[String] {
         is_uppercase(prev_char) &&
         i + 1 < chars.length() &&
         is_lowercase(chars[i + 1]) {
-        // PASCALCase -> PascalCase boundary  
+        // PASCALCase -> PascalCase boundary
         true
       } else if is_digit(char) && is_letter(prev_char) {
         // letter -> digit boundary
         true
       } else if is_letter(char) && is_digit(prev_char) {
-        // digit -> letter boundary  
+        // digit -> letter boundary
         true
       } else {
         false
