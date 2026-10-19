@@ -129,7 +129,7 @@ fn is_digit(char : Char) -> Bool {
 /// Convert one ASCII letter to uppercase.
 fn to_uppercase(char : Char) -> Char {
   if is_lowercase(char) {
-    (char.to_int() - 32) |> Int::unsafe_to_char
+    (char.to_int() - 32) |> Int32::unsafe_to_char
   } else {
     char
   }
@@ -139,7 +139,7 @@ fn to_uppercase(char : Char) -> Char {
 /// Convert one ASCII letter to lowercase.
 fn to_lowercase(char : Char) -> Char {
   if is_uppercase(char) {
-    (char.to_int() + 32) |> Int::unsafe_to_char
+    (char.to_int() + 32) |> Int32::unsafe_to_char
   } else {
     char
   }

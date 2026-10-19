@@ -9,7 +9,10 @@
 /// ```mbt check
 /// test "dot_case doc example" {
 ///   assert_eq(@case.dot_case("hello world"), "hello.world")
-///   assert_eq(@case.dot_case("databaseConnectionString"), "database.connection.string")
+///   assert_eq(
+///     @case.dot_case("databaseConnectionString"),
+///     "database.connection.string",
+///   )
 ///   assert_eq(@case.dot_case(""), "")
 /// }
 /// ```
