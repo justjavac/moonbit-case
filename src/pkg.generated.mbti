@@ -49,4 +49,3 @@ pub fn upper_flat_case(String) -> String
 // Type aliases
 
 // Traits
-
